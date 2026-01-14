@@ -1,0 +1,230 @@
+/* Reset */
+* {
+    box-sizing: border-box;
+}
+.hero {
+    height: 100vh; /* full screen */
+    background: 
+        linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+        url("images/hero.jpg");
+    background-size: cover;
+    background-position: center;
+    color: white;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Body */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #F8FAFC;
+    color: #1E293B;
+}
+
+/* ================= HEADER ================= */
+.main-header {
+    background-color: #0F172A;
+    padding: 25px 40px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    width: 60px;
+    height: 60px;
+    background-color: #ffffff;
+    color: rgb(0, 0, 0);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.brand-text h1 {
+    margin: 0;
+    font-size: 28px;
+    color: white;
+}
+
+.brand-text p {
+    margin: 5px 0 0;
+    font-size: 14px;
+    color: #CBD5E1;
+}
+
+/* ================= HERO ================= */
+.hero {
+    background-image: url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: rgba(15, 23, 42, 0.75);
+    background-blend-mode: darken;
+    padding: 120px 20px;
+    text-align: center;
+    color: white;
+}
+
+.hero h2 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+    color: #E5E7EB;
+}
+
+/* ================= BUTTONS ================= */
+.btn {
+    background-color: #ffffff;
+    color: rgb(0, 0, 0);
+    padding: 12px 32px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 25px;
+    transition: 0.3s ease;
+    display: inline-block;
+}
+
+.btn:hover {
+    background-color: #f7a3f5;
+}
+
+/* ================= COURSES ================= */
+.courses {
+    padding: 70px 20px;
+    background-color: #F8FAFC;
+    text-align: center;
+}
+
+.courses h2 {
+    font-size: 30px;
+    margin-bottom: 40px;
+}
+
+.course-box {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.course {
+    width: 260px;
+    height: 180px;
+    background-color: #0F172A;
+    color: white;
+    border-radius: 12px;
+    padding: 20px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.course h3 {
+    margin-top: 0;
+}
+
+.course p {
+    color: #CBD5E1;
+    font-size: 14px;
+}
+
+.course:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.25);
+}
+
+/* ================= ABOUT ================= */
+.about {
+    background-color: #E2E8F0;
+    padding: 70px 20px;
+    text-align: center;
+}
+
+.about h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.about p {
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.6;
+    color: #334155;
+}
+
+/* ================= INFO SECTION ================= */
+.info-section {
+    padding: 70px 20px;
+    background-color: #F8FAFC;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    text-align: center;
+}
+
+.info-box {
+    width: 400px;
+    min-height: 200px;
+    background-color: white;
+    border-radius: 12px;
+    border: 1px solid #CBD5E1;
+    padding: 30px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* ================= CONTACT ================= */
+.contact {
+    padding: 70px 20px;
+    background-color: #0F172A;
+    color: white;
+    text-align: center;
+}
+
+.contact h2 {
+    margin-bottom: 20px;
+}
+
+.contact p {
+    color: #CBD5E1;
+    font-size: 15px;
+}
+
+/* ================= FOOTER ================= */
+footer {
+    background-color: #020617;
+    color: #E5E7EB;
+    text-align: center;
+    padding: 15px;
+    font-size: 14px;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+    .hero h2 {
+        font-size: 32px;
+    }
+
+    .brand {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .info-box {
+        width: 100%;
+    }
+}
